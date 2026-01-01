@@ -6,7 +6,7 @@ We are an epic group of friends across the world interested in Computer Graphics
 
 We primarily use the proprietary messaging application [Discord](https://discord.com/), but also have a self-hosted instance of the open-source chat app [Zulip](https://zulip.com/).
 
-If you are interested in joining, please contact one of our members, or email [Zi7ar21](https://github.com/Zi7ar21):
+If you are interested in joining, please contact one of our members, or email [Zi7ar21](https://github.com/Zi7ar21) ([PGP](https://astrograde.net/3B3734014D12DBC7FA8D8C1F697D086E2EB2407B.asc)):
 
 ```
 zi7ar21 [at] astrograde.net
